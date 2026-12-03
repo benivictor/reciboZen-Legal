@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidad — ReciboZen / Privacy Policy — ReciboZen</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 780px; margin: 0 auto; padding: 24px 20px 80px; color: #0B2545; line-height: 1.55; }
+  h1 { color: #0B2545; }
+  h2 { color: #0B2545; border-bottom: 2px solid #17B8A6; padding-bottom: 4px; margin-top: 40px; }
+  a { color: #17B8A6; }
+  .meta { color: #555; font-size: 0.9em; }
+  .lang-block { margin-top: 60px; padding-top: 20px; border-top: 3px solid #0B2545; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #0B2545; color: #fff; }
+</style>
+</head>
+<body>
+
+<h1>Política de privacidad de ReciboZen</h1>
+<p class="meta">Última actualización: 3 de diciembre de 2026<br>
+Responsable: Victor (desarrollador independiente) — contacto: <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a></p>
+
+<p>Esta política describe qué datos recoge la aplicación móvil <strong>ReciboZen</strong> ("la app"),
+para qué se usan y qué opciones tiene el usuario sobre ellos.</p>
+
+<h2>1. Resumen</h2>
+<p>ReciboZen procesa las fotos de tickets y facturas <strong>en el propio dispositivo</strong> para
+extraer fecha, proveedor, importe y categoría, sin enviar la imagen ni su texto a ningún servidor.
+Los gastos y las fotos se guardan en el teléfono y el desarrollador no tiene acceso a ellos. Solo si
+el usuario lo acepta, la app envía datos de uso e informes de errores, que nunca incluyen gastos ni
+fotos. La app no vende datos a terceros ni los usa con fines publicitarios.</p>
+
+<h2>2. Datos que recoge la app</h2>
+<table>
+<tr><th>Dato</th><th>Origen</th><th>Finalidad</th><th>¿Dónde se almacena?</th></tr>
+<tr><td>Fotos de tickets/facturas</td><td>Cámara del dispositivo</td><td>Extraer fecha, proveedor, importe y categoría mediante OCR en el dispositivo</td><td>Solo en el dispositivo. No se incluyen en la copia de seguridad en la nube de Android.</td></tr>
+<tr><td>Datos del gasto (fecha, proveedor, importe, impuesto, categoría, nota)</td><td>Introducidos por el usuario o extraídos automáticamente y confirmados por el usuario</td><td>Mostrar el historial y los resúmenes de gasto dentro de la app</td><td>En el dispositivo. Si el usuario tiene activada la copia de seguridad de Android, también en su propia cuenta de Google (ver apartado 5).</td></tr>
+<tr><td>Datos de uso y errores (eventos como "ticket escaneado" o "exportación CSV", fallos de la app, modelo y versión de Android, identificador de instalación)</td><td>Generados por la app, <strong>solo si el usuario lo acepta</strong></td><td>Entender qué funciones se usan y detectar errores para poder corregirlos</td><td>Firebase Analytics y Firebase Crashlytics (servidores de Google)</td></tr>
+<tr><td>Datos técnicos del reconocimiento de texto (modelo y versión de Android, versión de la app, identificador de instalación, rendimiento y códigos de error)</td><td>Generados por Google ML Kit al escanear. No incluyen la foto ni el texto del ticket</td><td>Diagnóstico y mejora de ML Kit por parte de Google</td><td>Servidores de Google</td></tr>
+<tr><td>Información de compra (estado de la suscripción)</td><td>Google Play Billing</td><td>Activar el plan Pro</td><td>En el dispositivo. Google Play gestiona el pago; ReciboZen nunca recibe datos de la tarjeta.</td></tr>
+</table>
+
+<h2>3. Datos que NO recoge la app</h2>
+<p>ReciboZen no accede a los contactos, mensajes, ubicación GPS, ni a otros archivos del
+dispositivo distintos de las fotos que el propio usuario toma dentro de la app. No requiere
+registro ni crea ninguna cuenta. No incluye publicidad ni utiliza el identificador de publicidad del
+dispositivo.</p>
+
+<h2>4. Base legal y finalidad del tratamiento</h2>
+<p>Los gastos y las fotos se tratan en el dispositivo para prestar el servicio que el usuario
+solicita. Los datos de uso y errores se envían únicamente con el <strong>consentimiento</strong> del
+usuario, que se pide al abrir la app por primera vez y se puede dar o retirar en cualquier momento
+en Ajustes → Privacidad. La app funciona igual si no se concede. Los datos técnicos de ML Kit son
+necesarios para el funcionamiento del reconocimiento de texto; quien no quiera generarlos puede
+introducir los gastos a mano.</p>
+
+<h2>5. Conservación de los datos</h2>
+<p>Los gastos y las fotos permanecen en el dispositivo hasta que el usuario los borra o desinstala
+la app. Al borrar un gasto se borra también la foto de su ticket.</p>
+<p>Android puede guardar una copia de seguridad del historial de gastos y de las preferencias de la
+app, sin las fotos, en la cuenta de Google del usuario. Esa copia la gestiona Google, el
+desarrollador no puede verla, y se desactiva o se borra desde los ajustes del teléfono (Google →
+Copia de seguridad).</p>
+<p>Los datos de uso y los informes de errores se conservan según la configuración estándar de
+Firebase (como máximo, 14 meses).</p>
+
+<h2>6. Terceros con los que se comparten datos</h2>
+<p>ReciboZen utiliza los siguientes servicios de Google:</p>
+<table>
+<tr><th>Servicio</th><th>Uso</th><th>Datos implicados</th></tr>
+<tr><td>Firebase Analytics y Crashlytics</td><td>Estadísticas de uso e informes de errores</td><td>Datos de uso y errores, solo con consentimiento</td></tr>
+<tr><td>Google ML Kit</td><td>Reconocimiento de texto (OCR) en el dispositivo</td><td>Datos técnicos. Nunca la foto ni el texto del ticket</td></tr>
+<tr><td>Google Play Billing</td><td>Gestión de la suscripción</td><td>Estado de la suscripción</td></tr>
+</table>
+<p>No se venden ni ceden datos a terceros con fines comerciales o publicitarios. Cuando el usuario
+exporta sus gastos a CSV, es él quien elige con qué aplicación compartir el archivo.</p>
+
+<h2>7. Derechos del usuario</h2>
+<p>El usuario puede, en cualquier momento: borrar cualquier gasto desde la propia app; retirar el
+consentimiento de los datos de uso y errores en Ajustes; y desinstalar la app, lo que elimina todos
+los datos guardados en el dispositivo. También puede ejercer sus derechos de acceso, rectificación,
+supresión, oposición, limitación y portabilidad escribiendo a <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a>,
+y reclamar ante la autoridad de protección de datos de su país (en España, la Agencia Española de
+Protección de Datos).</p>
+
+<h2>8. Menores de edad</h2>
+<p>ReciboZen no está dirigida a menores de 13 años y no recoge intencionadamente datos de
+menores.</p>
+
+<h2>9. Seguridad</h2>
+<p>Los gastos y las fotos se guardan en el almacenamiento privado de la app, al que no pueden acceder
+otras aplicaciones. Los datos que se envían a los servicios de Google viajan cifrados (HTTPS/TLS).</p>
+
+<h2>10. Cambios en esta política</h2>
+<p>Si esta política cambia de forma relevante, se actualizará la fecha indicada al principio del
+documento y, cuando proceda, se avisará dentro de la app.</p>
+
+<h2>11. Contacto</h2>
+<p>Para cualquier duda sobre privacidad: <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a></p>
+
+
+<div class="lang-block">
+<h1>ReciboZen Privacy Policy</h1>
+<p class="meta">Last updated: December 3, 2026<br>
+Data controller: Victor (independent developer) — contact: <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a></p>
+
+<p>This policy describes what data the <strong>ReciboZen</strong> mobile app ("the app") collects,
+what it is used for, and what choices the user has over it.</p>
+
+<h2>1. Summary</h2>
+<p>ReciboZen processes photos of receipts and invoices <strong>on the device itself</strong> to
+extract the date, merchant, amount and category. Neither the image nor its text is sent to any
+server. Expenses and photos are stored on the phone and the developer has no access to them. Only if
+the user accepts, the app sends usage data and crash reports, which never include expenses or photos.
+The app does not sell data to third parties or use it for advertising.</p>
+
+<h2>2. Data collected</h2>
+<table>
+<tr><th>Data</th><th>Source</th><th>Purpose</th><th>Where it is stored</th></tr>
+<tr><td>Photos of receipts/invoices</td><td>Device camera</td><td>Extract date, merchant, amount and category via on-device OCR</td><td>Device only. They are not included in Android's cloud backup.</td></tr>
+<tr><td>Expense data (date, merchant, amount, tax, category, note)</td><td>Entered by the user or extracted automatically and confirmed by the user</td><td>Show expense history and summaries inside the app</td><td>On the device. If the user has Android backup turned on, also in their own Google account (see section 5).</td></tr>
+<tr><td>Usage data and crash reports (events such as "receipt scanned" or "CSV export", app crashes, device model and Android version, installation identifier)</td><td>Generated by the app, <strong>only if the user accepts</strong></td><td>Understand which features are used and detect errors so they can be fixed</td><td>Firebase Analytics and Firebase Crashlytics (Google servers)</td></tr>
+<tr><td>Technical data from text recognition (device model and Android version, app version, installation identifier, performance and error codes)</td><td>Generated by Google ML Kit when scanning. It does not include the photo or the receipt text</td><td>Diagnostics and improvement of ML Kit by Google</td><td>Google servers</td></tr>
+<tr><td>Purchase information (subscription status)</td><td>Google Play Billing</td><td>Enable the Pro plan</td><td>On the device. Google Play handles payment; ReciboZen never receives card data.</td></tr>
+</table>
+
+<h2>3. Data NOT collected</h2>
+<p>ReciboZen does not access contacts, messages, GPS location, or any device files other than the
+photos the user takes within the app. It requires no registration and creates no account. The app
+contains no advertising and does not use the device's advertising identifier.</p>
+
+<h2>4. Legal basis and purpose</h2>
+<p>Expenses and photos are processed on the device to provide the service the user requests. Usage
+data and crash reports are sent only with the user's <strong>consent</strong>, which is requested the
+first time the app is opened and can be given or withdrawn at any time in Settings → Privacy. The app
+works the same without it. ML Kit's technical data is necessary for text recognition to work; users
+who do not want to generate it can enter expenses manually.</p>
+
+<h2>5. Data retention</h2>
+<p>Expenses and photos remain on the device until the user deletes them or uninstalls the app.
+Deleting an expense also deletes its receipt photo.</p>
+<p>Android may keep a backup of the expense history and app preferences, without the photos, in the
+user's Google account. That backup is managed by Google, the developer cannot see it, and it can be
+turned off or deleted in the phone's settings (Google → Backup).</p>
+<p>Usage data and crash reports are retained according to Firebase's standard configuration (14
+months at most).</p>
+
+<h2>6. Third parties data is shared with</h2>
+<p>ReciboZen uses the following Google services:</p>
+<table>
+<tr><th>Service</th><th>Use</th><th>Data involved</th></tr>
+<tr><td>Firebase Analytics and Crashlytics</td><td>Usage statistics and crash reports</td><td>Usage data and crash reports, only with consent</td></tr>
+<tr><td>Google ML Kit</td><td>On-device text recognition (OCR)</td><td>Technical data. Never the photo or the receipt text</td></tr>
+<tr><td>Google Play Billing</td><td>Subscription management</td><td>Subscription status</td></tr>
+</table>
+<p>Data is not sold or shared with third parties for commercial or advertising purposes. When users
+export their expenses to CSV, they choose which app to share the file with.</p>
+
+<h2>7. User rights</h2>
+<p>The user can, at any time: delete any expense from within the app; withdraw consent for usage data
+and crash reports in Settings; and uninstall the app, which removes all data stored on the device.
+Users can also exercise their rights of access, rectification, erasure, objection, restriction and
+portability by writing to <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a>, and lodge a complaint with their country's data protection authority
+(in Spain, the Agencia Española de Protección de Datos).</p>
+
+<h2>8. Children</h2>
+<p>ReciboZen is not directed at children under 13 and does not knowingly collect data from
+children.</p>
+
+<h2>9. Security</h2>
+<p>Expenses and photos are kept in the app's private storage, which other apps cannot access. Data
+sent to Google services is encrypted in transit (HTTPS/TLS).</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes materially, the date at the top of this document will be updated and,
+where appropriate, users will be notified within the app.</p>
+
+<h2>11. Contact</h2>
+<p>For any privacy question: <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a></p>
+</div>
+
+</body>
+</html>
