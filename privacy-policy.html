@@ -35,8 +35,8 @@ fotos. La app no vende datos a terceros ni los usa con fines publicitarios.</p>
 <h2>2. Datos que recoge la app</h2>
 <table>
 <tr><th>Dato</th><th>Origen</th><th>Finalidad</th><th>¿Dónde se almacena?</th></tr>
-<tr><td>Fotos de tickets/facturas</td><td>Cámara del dispositivo</td><td>Extraer fecha, proveedor, importe y categoría mediante OCR en el dispositivo</td><td>En el dispositivo. No se incluyen en la copia de seguridad en la nube de Android; sí en la copia en un archivo, si el usuario la hace (ver apartado 5).</td></tr>
-<tr><td>Datos del gasto (fecha, proveedor, importe, impuesto, categoría, nota)</td><td>Introducidos por el usuario o extraídos automáticamente y confirmados por el usuario</td><td>Mostrar el historial y los resúmenes de gasto dentro de la app</td><td>En el dispositivo. Si el usuario tiene activada la copia de seguridad de Android, también en su propia cuenta de Google (ver apartado 5).</td></tr>
+<tr><td>Fotos y PDF de tickets/facturas</td><td>Cámara del dispositivo, o un archivo que elige el usuario</td><td>Extraer fecha, proveedor, importe y categoría mediante OCR en el dispositivo</td><td>En el dispositivo. No se incluyen en la copia de seguridad en la nube de Android; sí en la copia en un archivo, si el usuario la hace (ver apartado 5).</td></tr>
+<tr><td>Datos del gasto (fecha, proveedor y su NIF, importe, impuesto, categoría, nota)</td><td>Introducidos por el usuario o extraídos automáticamente y confirmados por el usuario</td><td>Mostrar el historial y los resúmenes de gasto dentro de la app</td><td>En el dispositivo. Si el usuario tiene activada la copia de seguridad de Android, también en su propia cuenta de Google (ver apartado 5).</td></tr>
 <tr><td>Datos de uso y errores (eventos como "ticket escaneado", "exportación CSV" o el alta en el plan Pro, fallos de la app, modelo y versión de Android, identificador de instalación y ubicación aproximada, que Google deduce de la dirección IP)</td><td>Generados por la app, <strong>solo si el usuario lo acepta</strong></td><td>Entender qué funciones se usan y detectar errores para poder corregirlos</td><td>Firebase Analytics y Firebase Crashlytics (servidores de Google)</td></tr>
 <tr><td>Datos técnicos del reconocimiento de texto (modelo y versión de Android, versión de la app, identificador de instalación, rendimiento y códigos de error)</td><td>Generados por Google ML Kit al escanear. No incluyen la foto ni el texto del ticket</td><td>Diagnóstico y mejora de ML Kit por parte de Google</td><td>Servidores de Google</td></tr>
 <tr><td>Información de compra (estado de la suscripción)</td><td>Google Play Billing</td><td>Activar el plan Pro</td><td>En el dispositivo. Google Play gestiona el pago; ReciboZen nunca recibe datos de la tarjeta.</td></tr>
@@ -44,7 +44,7 @@ fotos. La app no vende datos a terceros ni los usa con fines publicitarios.</p>
 
 <h2>3. Datos que NO recoge la app</h2>
 <p>ReciboZen no accede a los contactos, mensajes, ubicación GPS, ni a otros archivos del
-dispositivo distintos de las fotos que el propio usuario toma dentro de la app y de las copias que elige restaurar. No requiere
+dispositivo distintos de las fotos que el propio usuario toma dentro de la app y de los archivos que elige importar o restaurar. No requiere
 registro ni crea ninguna cuenta. No incluye publicidad ni utiliza el identificador de publicidad del
 dispositivo.</p>
 
@@ -88,6 +88,17 @@ supresión, oposición, limitación y portabilidad escribiendo a <a href="mailto
 y reclamar ante la autoridad de protección de datos de su país (en España, la Agencia Española de
 Protección de Datos).</p>
 
+<h3 id="borrar-datos">Cómo pedir que se borren los datos de ReciboZen</h3>
+<ul>
+<li><strong>Gastos y fotos:</strong> solo están en el dispositivo, así que los borra el propio usuario, desde la app o
+desinstalándola. La copia de Android se borra en los ajustes del teléfono (apartado 5).</li>
+<li><strong>Datos de uso y errores:</strong> se dejan de enviar al desactivarlos en Ajustes → Privacidad. Para pedir que se
+borren los ya enviados, escribe a <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a> con el asunto
+«Borrar mis datos de ReciboZen». Recibirás respuesta en un mes como máximo. Como esos datos no llevan nombre ni correo,
+puede que haga falta preguntarte algo más para encontrarlos. Los que no se puedan asociar a tu dispositivo se borran solos
+al acabar el plazo del apartado 5.</li>
+</ul>
+
 <h2>8. Menores de edad</h2>
 <p>ReciboZen no está dirigida a menores de 13 años y no recoge intencionadamente datos de
 menores.</p>
@@ -122,8 +133,8 @@ The app does not sell data to third parties or use it for advertising.</p>
 <h2>2. Data collected</h2>
 <table>
 <tr><th>Data</th><th>Source</th><th>Purpose</th><th>Where it is stored</th></tr>
-<tr><td>Photos of receipts/invoices</td><td>Device camera</td><td>Extract date, merchant, amount and category via on-device OCR</td><td>On the device. They are not included in Android's cloud backup; they are included in the backup file, if the user makes one (see section 5).</td></tr>
-<tr><td>Expense data (date, merchant, amount, tax, category, note)</td><td>Entered by the user or extracted automatically and confirmed by the user</td><td>Show expense history and summaries inside the app</td><td>On the device. If the user has Android backup turned on, also in their own Google account (see section 5).</td></tr>
+<tr><td>Photos and PDFs of receipts/invoices</td><td>Device camera, or a file chosen by the user</td><td>Extract date, merchant, amount and category via on-device OCR</td><td>On the device. They are not included in Android's cloud backup; they are included in the backup file, if the user makes one (see section 5).</td></tr>
+<tr><td>Expense data (date, merchant and its tax ID, amount, tax, category, note)</td><td>Entered by the user or extracted automatically and confirmed by the user</td><td>Show expense history and summaries inside the app</td><td>On the device. If the user has Android backup turned on, also in their own Google account (see section 5).</td></tr>
 <tr><td>Usage data and crash reports (events such as "receipt scanned", "CSV export" or subscribing to the Pro plan, app crashes, device model and Android version, installation identifier, and approximate location, which Google derives from the IP address)</td><td>Generated by the app, <strong>only if the user accepts</strong></td><td>Understand which features are used and detect errors so they can be fixed</td><td>Firebase Analytics and Firebase Crashlytics (Google servers)</td></tr>
 <tr><td>Technical data from text recognition (device model and Android version, app version, installation identifier, performance and error codes)</td><td>Generated by Google ML Kit when scanning. It does not include the photo or the receipt text</td><td>Diagnostics and improvement of ML Kit by Google</td><td>Google servers</td></tr>
 <tr><td>Purchase information (subscription status)</td><td>Google Play Billing</td><td>Enable the Pro plan</td><td>On the device. Google Play handles payment; ReciboZen never receives card data.</td></tr>
@@ -131,7 +142,7 @@ The app does not sell data to third parties or use it for advertising.</p>
 
 <h2>3. Data NOT collected</h2>
 <p>ReciboZen does not access contacts, messages, GPS location, or any device files other than the
-photos the user takes within the app and the backups they choose to restore. It requires no registration and creates no account. The app
+photos the user takes within the app and the files they choose to import or restore. It requires no registration and creates no account. The app
 contains no advertising and does not use the device's advertising identifier.</p>
 
 <h2>4. Legal basis and purpose</h2>
@@ -170,6 +181,17 @@ and crash reports in Settings; and uninstall the app, which removes all data sto
 Users can also exercise their rights of access, rectification, erasure, objection, restriction and
 portability by writing to <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a>, and lodge a complaint with their country's data protection authority
 (in Spain, the Agencia Española de Protección de Datos).</p>
+
+<h3 id="delete-data">How to request deletion of ReciboZen data</h3>
+<ul>
+<li><strong>Expenses and photos:</strong> they are only on the device, so users delete them themselves, from within the app
+or by uninstalling it. Android's backup is deleted in the phone's settings (section 5).</li>
+<li><strong>Usage data and crash reports:</strong> they stop being sent when turned off in Settings → Privacy. To request
+deletion of those already sent, write to <a href="mailto:victorbb2000@gmail.com">victorbb2000@gmail.com</a> with the subject
+"Delete my ReciboZen data". You will get a reply within one month at most. As this data carries no name or email address, we
+may need to ask you something else to find it. Data that cannot be linked to your device is deleted automatically at the end
+of the period in section 5.</li>
+</ul>
 
 <h2>8. Children</h2>
 <p>ReciboZen is not directed at children under 13 and does not knowingly collect data from
